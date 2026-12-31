@@ -517,6 +517,7 @@
       r.el.classList.remove('is-instant');
       r.el.classList.add('is-open');
       r.el.addEventListener('click', go, { once: true });
+      setTimeout(go, 3000);                              // never leave the visitor waiting on the scene
 
       await wait(140);                                   // the room opens while he is still typing
       r.walker.classList.remove('is-seated', 'is-typing');
@@ -535,6 +536,8 @@
   const arrive = async () => {
     const html = document.documentElement;
     const r = getRoom();
+    // Safety net: if the scene stalls (for example in a background tab), show the page anyway.
+    const bail = setTimeout(() => { r.el.classList.remove('is-instant', 'is-open'); html.classList.remove('is-arriving'); }, 4000);
     try {
       r.kicker.textContent = 'Arrived at';
       r.name.textContent = pageRoom;
@@ -572,6 +575,7 @@
     } catch (e) {
       r.el.classList.remove('is-open', 'is-instant');
     }
+    clearTimeout(bail);
     html.classList.remove('is-arriving');
   };
 
