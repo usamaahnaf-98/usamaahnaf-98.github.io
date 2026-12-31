@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var r=JSON.parse(sessionStorage.getItem('room')||'null');if(r&&Date.now()-r.at<10000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('is-arriving')}catch(e){}})();</script>
 </head>
 <body data-room="Home">
@@ -76,15 +76,6 @@
         <span class="mapframe__tick mapframe__tick--l1" aria-hidden="true">23°50′N</span>
         <span class="mapframe__tick mapframe__tick--r1" aria-hidden="true">23°45′N</span>
         <svg class="mapframe__north" viewBox="0 0 34 46" aria-hidden="true"><path d="M17 12 8 40l9-6 9 6z" fill="currentColor"/><path d="M17 12v22" stroke="#e6efe8" stroke-width="1.200"/><text x="17" y="9" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="currentColor">N</text></svg>
-        <figcaption class="mapframe__legend">
-          <b>Legend</b>
-          <ul>
-            <li><i style="background:#17756b"></i>Water quality</li>
-            <li><i style="background:#a6cf4a"></i>Climate adaptation</li>
-            <li><i style="background:#e08a5b"></i>Disaster risk</li>
-            <li><i style="background:#e6d2a0"></i>GIS and remote sensing</li>
-          </ul>
-        </figcaption>
       </figure>
     </div>
   </section>
@@ -99,7 +90,7 @@
       </div>
       <div class="stats" data-stagger>
         <div class="stat" data-reveal>
-          <div class="stat__num"><span data-count="3.681">3.681</span><small>/ 4.00</small></div>
+          <div class="stat__num"><span data-count="3.68">3.68</span><small>/ 4.00</small></div>
           <p class="stat__label">CGPA, B.Sc. (Honours) in Environmental Science and Disaster Management</p>
         </div>
         <div class="stat" data-reveal>
@@ -267,7 +258,7 @@
             <p class="when">2021 to 2026</p>
             <h3>B.Sc. (Honours) in Environmental Science and Disaster Management</h3>
             <p class="where">Patuakhali Science and Technology University (PSTU), Bangladesh</p>
-            <p>CGPA 3.681 out of 4.00. Thesis: <a href="research.html#thesis">Assessment of Drinking Water Quality and Non-Carcinogenic Health Risks in Tea Stalls of Mirpur, Dhaka</a>.</p>
+            <p>CGPA 3.68 out of 4.00. Thesis: <a href="research.html#thesis">Assessment of Drinking Water Quality and Non-Carcinogenic Health Risks in Tea Stalls of Mirpur, Dhaka</a>.</p>
           </li>
           <li data-reveal>
             <p class="when">2020</p>
@@ -395,12 +386,14 @@
 
   <!-- References -->
   <section class="section section--tint" id="references" aria-labelledby="references-title">
-    <div class="wrap split">
-      <div class="split__head" data-reveal>
-        <p class="eyebrow">Academic references</p>
-        <h2 class="title" id="references-title">People who know my work</h2>
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Academic references</p>
+          <h2 class="title" id="references-title">People who know my work</h2>
+        </div>
       </div>
-      <div class="refs" data-stagger>
+      <div class="refs refs--3" data-stagger>
         <div class="ref" data-reveal>
           <h3>Md. Ashiqur Rahman</h3>
           <p class="role">Undergraduate thesis supervisor</p>
@@ -412,6 +405,12 @@
           <p class="role">Research collaborator and co-author</p>
           <p>Professor, Department of Emergency Management, PSTU</p>
           <a href="mailto:zohageo@pstu.ac.bd">zohageo@pstu.ac.bd</a>
+        </div>
+        <div class="ref" data-reveal>
+          <h3>Dr. Md. Monirul Islam</h3>
+          <p class="role">Geospatial research assignment collaborator</p>
+          <p>Associate Professor, Department of Agricultural Economics, Bangladesh Agricultural University (BAU), Mymensingh</p>
+          <a href="mailto:monir96@bau.edu.bd">monir96@bau.edu.bd</a>
         </div>
       </div>
     </div>
@@ -453,7 +452,7 @@
   </div>
 </footer>
 
-<script src="assets/js/data.js?v=3" defer></script>
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/data.js?v=4" defer></script>
+<script src="assets/js/main.js?v=4" defer></script>
 </body>
 </html>
