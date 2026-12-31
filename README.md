@@ -37,7 +37,8 @@ assets/
 
 ## Animations
 
-- **Walking guide.** A small field researcher walks along the trail at the bottom of the screen as you scroll, and the markers on the trail jump to each section.
-- **Room change.** Moving to another page plays a short scene in which the guide walks through a door to the next page.
+- **Live desk scene.** A researcher sits at his desk typing on a laptop at the bottom left of every page. When you scroll he stands up and walks along the trail, and the markers on the trail jump to each section. Back at the top he sits down again.
+- **Room change.** Moving to another page plays a short scene in which he gets up from the desk, walks through the door of the next page and sits down at his desk there.
+- **Certificate wall.** The two rows of certificates on the home page drift on their own, run forward when you scroll up and backward when you scroll down.
 
 Both respect the visitor's "reduce motion" setting, and the guide can be hidden with the button at the bottom right.
