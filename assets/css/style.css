@@ -457,7 +457,10 @@ ul, ol { margin: 0; padding: 0; }
 
 .refs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 720px) { .refs { grid-template-columns: 1fr; } }
-.ref { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; }
+.refs--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 980px) { .refs--3 { grid-template-columns: 1fr; } }
+.ref { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; }
+.ref a { margin-top: auto; align-self: flex-start; overflow-wrap: anywhere; }
 .ref h3 { font-size: 1.15rem; font-weight: 700; }
 .ref .role { font: 500 .74rem var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--clay); margin: 8px 0 10px; }
 .ref p { color: var(--ink-2); font-size: .96rem; margin-bottom: 10px; }
