@@ -145,54 +145,93 @@
 
   /* ------------------------------------------------------ 5. Field guide */
 
-  // A small field researcher: sun hat, backpack with a rolled map, water-sample bottle.
+  // The guide: a researcher who works at his desk and gets up to walk you through the page.
+  // Side view, facing right. Limbs are jointed (hip, knee, shoulder, elbow) so he can sit, type and walk.
   const WALKER = `
 <svg class="walker" viewBox="0 0 100 150" aria-hidden="true" focusable="false">
-  <ellipse cx="52" cy="147" rx="21" ry="3" fill="#0c3a2d" opacity=".18"/>
-  <g class="w-top"><g class="w-arm w-arm--b">
-    <path d="M50 57v20l4.5 17" fill="none" stroke="#136b61" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="55" cy="96.500" r="5" fill="#b27a50"/>
-  </g></g>
-  <g class="w-leg w-leg--b">
-    <path d="M50 92v24" fill="none" stroke="#1c2e2a" stroke-width="12" stroke-linecap="round"/>
-    <g class="w-shin">
-      <path d="M50 116v21" fill="none" stroke="#1c2e2a" stroke-width="10.5" stroke-linecap="round"/>
-      <path d="M43.500 136.500H55c5.500 0 9 3 9 7v3H43.500z" fill="#3f2917"/>
+  <ellipse class="w-shadow" cx="52" cy="147" rx="21" ry="3" fill="#0c3a2d" opacity=".18"/>
+  <g class="w-all">
+    <g class="w-top"><g class="w-arm w-arm--b">
+      <path d="M50 57v20" fill="none" stroke="#136b61" stroke-width="9" stroke-linecap="round"/>
+      <g class="w-fore">
+        <path d="M50 77v16" fill="none" stroke="#136b61" stroke-width="8.500" stroke-linecap="round"/>
+        <circle cx="50" cy="95.500" r="4.800" fill="#b27a50"/>
+      </g>
+    </g></g>
+    <g class="w-leg w-leg--b">
+      <path d="M50 92v24" fill="none" stroke="#1c2e2a" stroke-width="12" stroke-linecap="round"/>
+      <g class="w-shin">
+        <path d="M50 116v21" fill="none" stroke="#1c2e2a" stroke-width="10.500" stroke-linecap="round"/>
+        <path d="M43.500 136.500H55c5.500 0 9 3 9 7v3H43.500z" fill="#3f2917"/>
+      </g>
     </g>
-  </g>
-  <g class="w-top">
-    <rect x="30" y="38" width="6" height="22" rx="3" fill="#f4ecd2" stroke="#b9a36a" stroke-width="1" transform="rotate(-12 33 49)"/>
-    <rect x="25" y="53" width="21" height="36" rx="8" fill="#c2572b"/>
-    <rect x="27.500" y="70" width="13" height="14" rx="4" fill="#9c4220"/>
-    <rect x="38" y="50" width="26" height="42" rx="11" fill="#1b8a7e"/>
-    <path d="M42.500 52q5 15 1 31" fill="none" stroke="#9c4220" stroke-width="4" stroke-linecap="round"/>
-    <rect x="52.500" y="62" width="8" height="7" rx="1.500" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.100"/>
-    <rect x="39" y="83" width="24" height="16" rx="7" fill="#2b4640"/>
-    <rect x="48" y="44" width="9" height="9" fill="#b9804f"/>
-    <circle cx="53" cy="34" r="14.500" fill="#c98f62"/>
-    <circle cx="67" cy="35.500" r="2.300" fill="#c98f62"/>
-    <path d="M40 27q-2.500 8 1.500 15 4 1 5-2-2-6-1-13z" fill="#1f1612"/>
-    <path d="M43.500 36q1 11.500 11 13 8 .5 11.500-6" fill="none" stroke="#1f1612" stroke-width="5" stroke-linecap="round"/>
-    <path d="M58 40.500q3 1.800 6-.2" fill="none" stroke="#6b3b22" stroke-width="1.300" stroke-linecap="round"/>
-    <path d="M56 29.300h6" stroke="#1f1612" stroke-width="1.400" stroke-linecap="round"/>
-    <ellipse class="w-eye" cx="59" cy="33" rx="1.700" ry="1.900" fill="#1f1612"/>
-    <path d="M39 26.500C39 14 45 8 53 8s14 6 14 18.500z" fill="#e6d2a0"/>
-    <path d="M39.200 21.500h27.600v5H39.200z" fill="#b04a20"/>
-    <ellipse cx="54" cy="26.800" rx="22" ry="4.200" fill="#d6be83"/>
-  </g>
-  <g class="w-leg w-leg--f">
-    <path d="M50 92v24" fill="none" stroke="#2b4640" stroke-width="12" stroke-linecap="round"/>
-    <g class="w-shin">
-      <path d="M50 116v21" fill="none" stroke="#2b4640" stroke-width="10.500" stroke-linecap="round"/>
-      <path d="M43.500 136.500H55c5.500 0 9 3 9 7v3H43.500z" fill="#5a3a22"/>
+    <g class="w-top">
+      <rect x="38" y="50" width="26" height="42" rx="11" fill="#1b8a7e"/>
+      <path d="M49 51.500l5 6 5-6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="39" y="83" width="24" height="16" rx="7" fill="#2b4640"/>
+      <rect x="48" y="44" width="9" height="9" fill="#b9804f"/>
+      <circle cx="53" cy="34" r="14.500" fill="#c98f62"/>
+      <circle cx="67" cy="35.500" r="2.300" fill="#c98f62"/>
+      <path d="M38.600 38C36 23 44 13 55 13.400c8 .300 13.600 6 12.600 13-4.600-3.600-10.600-4.600-16.600-2.600-5 1.700-7.400 6.600-7 14.200z" fill="#1f1612"/>
+      <circle cx="44.500" cy="18.500" r="5.200" fill="#1f1612"/><circle cx="53" cy="15" r="5.600" fill="#1f1612"/><circle cx="61" cy="17" r="5" fill="#1f1612"/>
+      <path d="M40 30q-2.500 6 1.500 12 4 1 5-2-2-5-1-10z" fill="#1f1612"/>
+      <path d="M43.500 36q1 11.500 11 13 8 .500 11.500-6" fill="none" stroke="#1f1612" stroke-width="5" stroke-linecap="round"/>
+      <path d="M58 40.500q3 1.800 6-.200" fill="none" stroke="#6b3b22" stroke-width="1.300" stroke-linecap="round"/>
+      <path d="M56 29.300h6" stroke="#1f1612" stroke-width="1.400" stroke-linecap="round"/>
+      <ellipse class="w-eye" cx="59" cy="33" rx="1.700" ry="1.900" fill="#1f1612"/>
     </g>
+    <g class="w-leg w-leg--f">
+      <path d="M50 92v24" fill="none" stroke="#2b4640" stroke-width="12" stroke-linecap="round"/>
+      <g class="w-shin">
+        <path d="M50 116v21" fill="none" stroke="#2b4640" stroke-width="10.500" stroke-linecap="round"/>
+        <path d="M43.500 136.500H55c5.500 0 9 3 9 7v3H43.500z" fill="#5a3a22"/>
+      </g>
+    </g>
+    <g class="w-top"><g class="w-arm w-arm--f">
+      <path d="M51 57v20" fill="none" stroke="#23a394" stroke-width="9" stroke-linecap="round"/>
+      <g class="w-fore">
+        <path d="M51 77v16" fill="none" stroke="#23a394" stroke-width="8.500" stroke-linecap="round"/>
+        <circle cx="51" cy="95.500" r="4.800" fill="#c98f62"/>
+      </g>
+    </g></g>
   </g>
-  <g class="w-top"><g class="w-arm w-arm--f">
-    <rect x="54" y="98" width="5.500" height="10.500" rx="2" fill="#9ad6ec" stroke="#2a7f9e" stroke-width=".9"/>
-    <rect x="55" y="96" width="3.500" height="3" fill="#2a7f9e"/>
-    <path d="M51 57v20l5 17" fill="none" stroke="#23a394" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="56.500" cy="96.500" r="5" fill="#c98f62"/>
-  </g></g>
+</svg>`;
+
+  // His workplace, drawn to the same scale as the guide: chair, desk, laptop, mug, lamp and a plant.
+  const DESK = `
+<svg class="desk" viewBox="0 0 192 150" aria-hidden="true" focusable="false">
+  <ellipse cx="29" cy="147" rx="17" ry="2.600" fill="#0c3a2d" opacity=".16"/>
+  <path d="M15 122Q10 104 12 86" fill="none" stroke="#114c3b" stroke-width="5.500" stroke-linecap="round"/>
+  <rect x="11" y="121.500" width="36" height="5.500" rx="2.700" fill="#114c3b"/>
+  <path d="M29 127v14M17 145h24" fill="none" stroke="#114c3b" stroke-width="3.200" stroke-linecap="round"/>
+  <circle cx="18" cy="146" r="2.200" fill="#0c3a2d"/><circle cx="40" cy="146" r="2.200" fill="#0c3a2d"/>
+  <path class="desk__light" d="M115.500 65.300L134.200 76.900 128 100.500H66z" fill="#e6d2a0" opacity=".36"/>
+  <rect x="146" y="105" width="11" height="42" rx="1.500" fill="#1a6450"/>
+  <path d="M148.500 114h6M148.500 124h6" stroke="#0c3a2d" stroke-width="1.200" stroke-linecap="round"/>
+  <rect x="76" y="105" width="3.200" height="42" fill="#1a6450"/>
+  <rect x="50" y="100.500" width="110" height="4.800" rx="2" fill="#114c3b"/>
+  <ellipse class="desk__glow" cx="84" cy="84" rx="15" ry="17" fill="#a6cf4a" opacity=".24"/>
+  <rect x="56" y="97.800" width="33" height="2.700" rx="1.300" fill="#0c3a2d"/>
+  <path d="M85.500 98h6.500l12-25.200-6.300-1.800z" fill="#0c3a2d"/>
+  <circle cx="97.300" cy="85" r="2.100" fill="#a6cf4a"/>
+  <path class="desk__screen" d="M86.600 96.500L97.600 72.300" stroke="#a6cf4a" stroke-width="1.900" stroke-linecap="round"/>
+  <path class="desk__steam" d="M112 88q-2-3 0-6t0-6M116 88q-2-3 0-6t0-6" fill="none" stroke="#17756b" stroke-width="1.100" stroke-linecap="round"/>
+  <rect x="109.500" y="91.500" width="9" height="9" rx="1.600" fill="#e6d2a0"/>
+  <path d="M118.500 93.500h1.500a2.200 2.200 0 0 1 0 4.500h-1.500" fill="none" stroke="#e6d2a0" stroke-width="1.400"/>
+  <path d="M136 100l4-22-12-12" fill="none" stroke="#0c3a2d" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="136" cy="100.300" rx="7" ry="1.700" fill="#0c3a2d"/>
+  <path d="M121 62h14l4 10h-22z" fill="#a6cf4a" transform="rotate(32 128 66)"/>
+  <path class="desk__plant" d="M173 133c-1-10-7-15-12-17 1 8 5 14 12 17zM173 133c0-12 3-19 7-23 2 9 0 17-7 23zM173 133c3-7 8-10 14-11-2 7-7 11-14 11z" fill="#17756b"/>
+  <path d="M165 133h16l-2 14h-12z" fill="#b04a20"/>
+</svg>`;
+
+  const CLOCK = `
+<svg viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+  <circle cx="30" cy="30" r="27" fill="#fff" stroke="#0c3a2d" stroke-width="3"/>
+  <path d="M30 6v4M30 50v4M6 30h4M50 30h4" stroke="#0c3a2d" stroke-width="2" stroke-linecap="round"/>
+  <path class="clock__h" d="M30 30V18" stroke="#0c3a2d" stroke-width="3.200" stroke-linecap="round"/>
+  <path class="clock__m" d="M30 30V11.500" stroke="#17756b" stroke-width="2.200" stroke-linecap="round"/>
+  <circle cx="30" cy="30" r="2.600" fill="#b04a20"/>
 </svg>`;
 
   const DECOR = {
@@ -202,6 +241,9 @@
   };
   const decorHtml = (cls, items) => items.map(([type, left, width]) =>
     `<div class="${cls}" style="left:${left}%;width:${width}px">${DECOR[type]}</div>`).join('');
+
+  // Where his chair sits inside the desk drawing, as a share of the guide's own width.
+  const SEAT = 0.30;
 
   const pageRoom = document.body.dataset.room || 'Home';
   const arrival = (() => {
@@ -220,13 +262,15 @@
     el.setAttribute('aria-hidden', 'true');
     el.innerHTML = `
       <div class="trail__ground"></div><div class="trail__done"></div>
-      ${decorHtml('trail__decor', [['grass', 6, 20], ['tree', 17, 22], ['reed', 29, 12], ['grass', 43, 22], ['reed', 58, 11], ['tree', 71, 26], ['grass', 84, 20], ['reed', 93, 12]])}
+      ${decorHtml('trail__decor', [['grass', 31, 20], ['tree', 41, 22], ['reed', 52, 12], ['grass', 62, 22], ['reed', 72, 11], ['tree', 81, 26], ['grass', 90, 20]])}
       <ol class="trail__stops"></ol>
-      <div class="trail__walker">${WALKER}<div class="trail__bubble"></div></div>
+      <div class="trail__desk">${DESK}</div>
+      <div class="trail__walker is-seated is-typing">${WALKER}<div class="trail__bubble"></div></div>
       <button class="trail__toggle" type="button" tabindex="-1">Hide guide</button>`;
     document.body.appendChild(el);
 
     const walker = $('.trail__walker', el);
+    const desk = $('.trail__desk', el);
     const bubble = $('.trail__bubble', el);
     const stopsList = $('.trail__stops', el);
     const toggle = $('.trail__toggle', el);
@@ -244,32 +288,60 @@
       return { section, btn, x: 0 };
     });
 
-    const PAD = 36;
-    let width = 0, maxScroll = 1, target = PAD, current = PAD, raf = 0, waved = false;
-    const xAt = p => PAD + clamp(p, 0, 1) * (width - PAD * 2);
+    const PAD_R = 36;
+    let width = 0, maxScroll = 1, seatX = 30, padL = 150, target = 30, current = 30;
+    let raf = 0, seated = true, standUntil = 0, typeTimer = 0, waved = false;
+    // At the desk the whole scene is shown larger; it eases back to trail size when he gets up.
+    let zoom = 1, ZOOM = 1.4, deskLeft = 14, seatOff = 17;
+    const atDesk = () => window.scrollY < 24;
+    const xAt = p => padL + clamp(p, 0, 1) * Math.max(0, width - padL - PAD_R);
+    const aim = () => { target = atDesk() ? seatX : xAt(window.scrollY / maxScroll); };
 
     const measure = () => {
       width = el.clientWidth;
+      const w = walker.offsetWidth || 56;
+      ZOOM = w > 48 ? 1.4 : 1.25;
+      deskLeft = desk.offsetLeft;
+      seatOff = w * SEAT;
+      seatX = deskLeft + seatOff;
+      padL = deskLeft + desk.offsetWidth + (w > 48 ? 26 : 14);
       maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       stops.forEach(stop => {
         const top = stop.section.getBoundingClientRect().top + window.scrollY - 96;
         stop.x = xAt(top / maxScroll);
         stop.btn.style.setProperty('--x', stop.x + 'px');
       });
-      target = xAt(window.scrollY / maxScroll);
+      el.style.setProperty('--from', padL + 'px');
+      aim();
+      if (seated) current = deskLeft + seatOff * zoom;
     };
 
     const paint = () => {
-      walker.style.transform = `translateX(${current.toFixed(1)}px)`;
-      el.style.setProperty('--done', current.toFixed(1) + 'px');
+      walker.style.transform = `translateX(${current.toFixed(1)}px) scale(${zoom.toFixed(3)})`;
+      desk.style.transform = `scale(${zoom.toFixed(3)})`;
+      el.style.setProperty('--done', Math.max(0, current - padL).toFixed(1) + 'px');
       let currentStop = null;
       stops.forEach(stop => {
-        const passed = stop.x <= current + 3;
+        const passed = !seated && stop.x <= current + 3;
         stop.btn.classList.toggle('is-passed', passed);
         stop.btn.classList.remove('is-current');
         if (passed) currentStop = stop;
       });
       if (currentStop) currentStop.btn.classList.add('is-current');
+    };
+
+    const sit = () => {
+      seated = true;
+      current = seatX;
+      walker.classList.remove('is-walking', 'is-back');
+      walker.classList.add('is-seated');
+      clearTimeout(typeTimer);
+      typeTimer = setTimeout(() => { if (seated) walker.classList.add('is-typing'); }, 460);
+    };
+    const stand = () => {
+      seated = false;
+      clearTimeout(typeTimer);
+      walker.classList.remove('is-seated', 'is-typing', 'is-waving');
     };
 
     const wave = () => {
@@ -280,16 +352,28 @@
       setTimeout(() => walker.classList.remove('is-waving'), 1600);
     };
 
-    const step = () => {
+    const step = now => {
+      raf = 0;
+      if (seated && !atDesk()) { stand(); standUntil = now + 430; }   // push the chair back first
+      const zoomGoal = seated ? ZOOM : 1;
+      zoom += (zoomGoal - zoom) * 0.16;
+      if (Math.abs(zoomGoal - zoom) < 0.004) zoom = zoomGoal;
+      if (seated || now < standUntil) {
+        current = deskLeft + seatOff * zoom;
+        paint();
+        if (!seated || zoom !== zoomGoal) raf = requestAnimationFrame(step);
+        return;
+      }
       const gap = target - current;
       if (Math.abs(gap) < 0.6) {
         current = target;
         walker.classList.remove('is-walking');
+        if (atDesk()) sit();                   // back at the desk: sit down and carry on typing
         paint();
-        raf = 0;
-        const atEnd = window.scrollY >= maxScroll - 4;
+        const atEnd = window.scrollY >= maxScroll - 4 && !seated;
         if (atEnd && !waved) { waved = true; wave(); }
         if (!atEnd) waved = false;
+        if (seated || zoom !== zoomGoal) raf = requestAnimationFrame(step);
         return;
       }
       current += gap * 0.13;
@@ -300,6 +384,13 @@
     };
     const kick = () => { if (!raf) raf = requestAnimationFrame(step); };
 
+    // Reduced motion: no walking, he is simply shown where the page is.
+    const snap = () => {
+      if (atDesk()) { if (!seated) sit(); zoom = ZOOM; current = deskLeft + seatOff * zoom; }
+      else { if (seated) stand(); zoom = 1; current = target; }
+      paint();
+    };
+
     const say = (text, ms) => {
       bubble.textContent = text;
       bubble.classList.add('is-on');
@@ -307,13 +398,13 @@
     };
 
     window.addEventListener('scroll', () => {
-      target = xAt(window.scrollY / maxScroll);
+      aim();
       bubble.classList.remove('is-on');
-      if (reduce) { current = target; paint(); } else kick();
+      if (reduce) snap(); else kick();
     }, { passive: true });
-    window.addEventListener('resize', () => { measure(); current = target; paint(); });
-    window.addEventListener('load', () => { measure(); kick(); });
-    if ('ResizeObserver' in window) new ResizeObserver(() => { measure(); kick(); }).observe(document.body);
+    window.addEventListener('resize', () => { measure(); if (reduce) snap(); else { if (!seated) current = target; paint(); kick(); } });
+    window.addEventListener('load', () => { measure(); if (reduce) snap(); else kick(); });
+    if ('ResizeObserver' in window) new ResizeObserver(() => { measure(); if (reduce) snap(); else kick(); }).observe(document.body);
 
     const setHidden = hidden => {
       el.classList.toggle('is-hidden', hidden);
@@ -324,17 +415,18 @@
     if (store.get('localStorage', 'guide-hidden') === '1') setHidden(true);
 
     measure();
-    current = target;
+    if (atDesk()) zoom = ZOOM;
+    current = deskLeft + seatOff * zoom;
     paint();
+    if (reduce) snap();
 
     return {
-      x: () => current,
       wave,
       greet() {
-        wave();
+        if (seated) wave();
         if (!store.get('sessionStorage', 'guide-hint') && window.scrollY < 40) {
           store.set('sessionStorage', 'guide-hint', '1');
-          setTimeout(() => say('Scroll down. I will walk you through.', 5200), 900);
+          setTimeout(() => say('Scroll down. I will get up and walk you through.', 5600), 1100);
         }
       }
     };
@@ -342,6 +434,8 @@
 
   /* ------------------------------------------------------- 6. Room change */
 
+  // Changing page: he gets up from his desk, walks to the door of the next page,
+  // steps out of the same door on the other side and sits down at his desk again.
   const ROOMS = { '': 'Home', 'index.html': 'Home', 'research.html': 'Research', 'projects.html': 'Projects', 'certificates.html': 'Certificates' };
   const fileOf = url => url.pathname.split('/').pop();
   const samePage = url => (fileOf(url) || 'index.html') === (fileOf(window.location) || 'index.html')
@@ -356,19 +450,26 @@
     el.innerHTML = `
       <svg class="topo" data-rings="13" data-seed="2.6" data-cy="0.42"></svg>
       <div class="room__title"><span class="room__kicker"></span><span class="room__name"></span></div>
-      ${decorHtml('room__decor', [['tree', 22, 96], ['grass', 37, 56], ['reed', 48, 30], ['grass', 58, 62], ['tree', 68, 74]])}
+      <div class="room__clock">${CLOCK}</div>
+      ${decorHtml('room__decor', [['grass', 58, 58], ['tree', 68, 76]])}
       <div class="room__floor"></div>
       <div class="door door--entry"><div class="door__frame"></div><div class="door__glow"></div><div class="door__leaf"></div><span class="door__sign"></span></div>
       <div class="door door--exit"><div class="door__frame"></div><div class="door__glow"></div><div class="door__leaf"></div><span class="door__sign"></span></div>
+      <div class="room__desk">${DESK}</div>
       <div class="room__walker">${WALKER}</div>`;
     document.body.appendChild(el);
     drawTopo($('.topo', el), false);
+    const time = new Date();
+    $('.clock__h', el).style.transform = `rotate(${(time.getHours() % 12) * 30 + time.getMinutes() / 2}deg)`;
+    $('.clock__m', el).style.transform = `rotate(${time.getMinutes() * 6}deg)`;
     room = {
       el,
       kicker: $('.room__kicker', el),
       name: $('.room__name', el),
       entry: $('.door--entry', el),
       exit: $('.door--exit', el),
+      desk: $('.room__desk', el),
+      clock: $('.room__clock', el),
       walker: $('.room__walker', el)
     };
     return room;
@@ -378,42 +479,60 @@
     [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }],
     { duration: ms, easing: 'linear', fill: 'forwards' }).finished;
 
+  // Puts the desk (and the clock above it) at `left` and returns where his chair is.
+  const placeDesk = (r, left) => {
+    r.desk.style.left = left + 'px';
+    r.clock.style.left = (left + r.desk.offsetWidth * 0.5) + 'px';
+    return left + r.walker.offsetWidth * SEAT;
+  };
+  const resetWalker = (r, x, seatedNow) => {
+    r.walker.getAnimations().forEach(anim => anim.cancel());
+    r.walker.classList.remove('is-walking', 'is-seated', 'is-typing');
+    if (seatedNow) r.walker.classList.add('is-seated', 'is-typing');
+    r.walker.style.transform = `translateX(${x}px)`;
+    r.walker.style.opacity = '1';
+  };
+
   let leaving = false;
   const leave = async (url, name) => {
     if (leaving) return;
     leaving = true;
     const r = getRoom();
+    let gone = false;
     const go = () => {
+      if (gone) return;
+      gone = true;
       store.set('sessionStorage', 'room', JSON.stringify({ from: pageRoom, to: name, at: Date.now() }));
       window.location.href = url.href;
     };
     try {
       r.kicker.textContent = 'Next stop';
       r.name.textContent = name;
-      $('.door__sign', r.entry).textContent = pageRoom;
       $('.door__sign', r.exit).textContent = name;
-      r.entry.style.display = '';
+      r.entry.style.display = 'none';
       r.exit.style.display = '';
-      r.entry.classList.remove('is-open');
       r.exit.classList.remove('is-open');
+      const seatX = placeDesk(r, Math.max(window.innerWidth * 0.07, 22));
+      resetWalker(r, seatX, true);
       r.el.classList.remove('is-instant');
       r.el.classList.add('is-open');
       r.el.addEventListener('click', go, { once: true });
 
+      await wait(140);                                   // the room opens while he is still typing
+      r.walker.classList.remove('is-seated', 'is-typing');
+      await wait(260);                                   // he stands up
       const exitX = doorCenter(r.exit);
-      const startX = clamp(trail.x(), doorCenter(r.entry) + 70, Math.max(doorCenter(r.entry) + 70, exitX - 240));
-      const ms = clamp(Math.abs(exitX - startX) / 0.62, 520, 1150);
-      r.walker.style.opacity = '1';
+      const ms = clamp(Math.abs(exitX - seatX) / 1.3, 300, 600);
       r.walker.classList.add('is-walking');
       setTimeout(() => r.exit.classList.add('is-open'), ms * 0.45);
-      await walkTo(r.walker, startX, exitX, ms);
+      await walkTo(r.walker, seatX, exitX, ms);
       r.walker.classList.remove('is-walking');
-      await r.walker.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, fill: 'forwards' }).finished;
+      await r.walker.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 110, fill: 'forwards' }).finished;
     } catch (e) { /* fall through to navigation */ }
     go();
   };
 
-  const arrive = async data => {
+  const arrive = async () => {
     const html = document.documentElement;
     const r = getRoom();
     try {
@@ -423,32 +542,40 @@
       // the same name as the door he walked into on the previous page.
       $('.door__sign', r.entry).textContent = pageRoom;
       r.exit.style.display = 'none';
+      r.entry.style.display = '';
       r.entry.classList.add('is-open');
       r.el.classList.add('is-instant', 'is-open');
       void r.el.offsetWidth;
       html.classList.remove('is-arriving');
 
-      const fromX = doorCenter(r.entry);
-      const toX = fromX + clamp(window.innerWidth * 0.26, 120, 320);
+      const doorRect = r.entry.getBoundingClientRect();
+      const fromX = doorRect.left + doorRect.width / 2;
+      const seatX = placeDesk(r, doorRect.right + (window.innerWidth > 620 ? 54 : 18));
+      resetWalker(r, fromX, false);
+      let skipped = false;
+      r.el.addEventListener('click', () => { skipped = true; }, { once: true });
+
       r.walker.classList.add('is-walking');
-      r.walker.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, fill: 'forwards' });
-      await walkTo(r.walker, fromX, toX, 620);
+      r.walker.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 110 });
+      await walkTo(r.walker, fromX, seatX, clamp(Math.abs(seatX - fromX) / 0.9, 240, 420));
       r.walker.classList.remove('is-walking');
       r.entry.classList.remove('is-open');
-      await wait(140);
+      r.walker.classList.add('is-seated');               // he sits down at his desk
+      if (!skipped) await wait(260);
+      r.walker.classList.add('is-typing');
+      if (!skipped) await wait(130);
       r.el.classList.remove('is-instant');
       void r.el.offsetWidth;
       r.el.classList.remove('is-open');
-      await wait(520);
+      await wait(400);
       r.exit.style.display = '';
-      trail.wave();
     } catch (e) {
       r.el.classList.remove('is-open', 'is-instant');
     }
     html.classList.remove('is-arriving');
   };
 
-  if (arrival) arrive(arrival);
+  if (arrival) arrive();
   else {
     document.documentElement.classList.remove('is-arriving');
     window.addEventListener('load', () => trail.greet());
@@ -672,6 +799,41 @@
       const imgs = row.map(cert => `<img src="assets/certificates/thumb/${cert.img}.jpg" alt="" decoding="async">`).join('');
       return `<a class="wall__row${r ? ' wall__row--b' : ''}" href="certificates.html" tabindex="-1">${imgs}${imgs}</a>`;
     }).join('');
+
+    // The rows follow the page: scrolling up runs them forward, scrolling down runs them
+    // backward, and the faster you scroll the faster they go. The two rows move in opposite directions.
+    if (!reduce && 'IntersectionObserver' in window) {
+      const tracks = $$('.wall__row', wall);
+      const offsets = tracks.map(() => 0);
+      const BASE = 95;                       // steady drift, pixels per second
+      let dir = 1, boost = 0, lastY = window.scrollY, lastT = 0, live = false, frame = 0;
+      wall.classList.add('is-live');
+      const tick = now => {
+        frame = 0;
+        if (!live) return;
+        const dt = lastT ? Math.min(0.064, (now - lastT) / 1000) : 0;
+        lastT = now;
+        const dy = window.scrollY - lastY;
+        lastY = window.scrollY;
+        if (dy) {
+          dir = dy < 0 ? 1 : -1;             // up = forward, down = backward
+          boost = clamp(boost + Math.abs(dy) * 9, 0, 2600);
+        }
+        boost *= Math.pow(0.02, dt);         // the burst fades within about a second
+        const speed = dir * (BASE + boost);
+        tracks.forEach((track, i) => {
+          const loop = track.scrollWidth / 2 + 9;
+          if (loop < 50) return;
+          offsets[i] = (((offsets[i] + (i % 2 ? -speed : speed) * dt) % loop) + loop) % loop;
+          track.style.transform = `translate3d(${-offsets[i].toFixed(1)}px,0,0)`;
+        });
+        frame = requestAnimationFrame(tick);
+      };
+      new IntersectionObserver(entries => {
+        live = entries[0].isIntersecting;
+        if (live && !frame) { lastT = 0; lastY = window.scrollY; frame = requestAnimationFrame(tick); }
+      }, { rootMargin: '200px 0px' }).observe(wall);
+    }
   }
 
   // Single pictures outside a gallery (for example on the Research page).
